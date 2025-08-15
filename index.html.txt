@@ -1,0 +1,31 @@
+GitHub（ギットハブ）は、プログラムやファイルを保存・管理して、他の人と共有できる無料のWebサービスです。主にソフトウェア開発者が使いますが、HTMLファイルや画像などを置いて、インターネット上に公開することもできます。
+
+GitHubには「GitHub Pages」という機能があり、ここに置いたHTMLファイルを無料でWebサイトとして公開できます。
+
+### 勤務表ページをGitHubで公開する流れ
+1. **GitHubのアカウントを作成**（無料）
+   - [https://github.com/](https://github.com/) から登録します。
+
+2. **新しいリポジトリ（ファイル置き場）を作成**
+   - ログイン後、右上の「＋」アイコンから「New repository」をクリック。
+   - Repository name（名前）を入力（例：`duty-roster`）。
+   - 公開設定は「Public」を選択。
+   - 「Create repository」をクリック。
+
+3. **HTMLファイルをアップロード**
+   - アップロードするファイルは、勤務表を表示するために作成した**勤務表WebページのHTMLファイル**（例：`index.html`）です。
+   - このファイルは、先ほどこちらで作成した「勤務表webページ（アップロードして即表示できる版）」のHTMLコードを保存したものになります。
+   - 作成したリポジトリ画面の中央付近に「…or upload an existing file」というリンクがあります。
+   - そこをクリックして「Upload files」ページを開きます。
+   - HTMLファイルを画面上にドラッグ＆ドロップするか、「choose your files」で選択します。
+   - ページ下部の「Commit changes」ボタンをクリックして確定します。
+
+4. **GitHub Pagesを有効化**
+   - リポジトリ画面の「Settings」→「Pages」を開く。
+   - Branchを`main`、フォルダを`/(root)`に設定して「Save」。
+
+5. **公開URLが発行**
+   - 数十秒〜数分後に「Your site is live at ...」のURLが表示されます。
+   - このURLをメンバーに共有すれば、勤務表ページが閲覧可能です。
+
+※ GitHub操作が難しい場合、NetlifyやVercelなどではドラッグ＆ドロップだけで同様に公開できます。
